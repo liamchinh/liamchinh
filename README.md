@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:liam.chinh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-liam.chinh.dev%40gmail.com-00F5FF?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/liamchinh/"><img src="https://img.shields.io/badge/LinkedIn-liamchinh-00F5FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:liam.chinh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-liam.chinh.dev%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=00F5FF&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/liamchinh/"><img src="https://img.shields.io/badge/LinkedIn-liamchinh-161b22?style=flat-square&logo=linkedin&logoColor=00F5FF&labelColor=0d1117" alt="LinkedIn" /></a>
 </p>
 
 ### Featured Projects
