@@ -1,17 +1,42 @@
-<h1 align="center">Welcome to my Profile!!👋</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,100:0083B0&height=180&section=header&text=Liam%20Chinh&fontSize=50&fontColor=ffffff&animation=fadeIn" width="100%" />
 
-### About Me:
-My name is Do Ba Chinh. A Website Developer from Vietnam. My main programming language is PHP and Laravel Framework. I'm currently learning React.JS and many other languages. In the future, I want to develop and challenge myself further to become a Full-Stack developer. 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00F5FF&multiline=true&repeat=false&width=780&height=200&lines=%24+whoami;%3E+Liam+Chinh%2C+Full-Stack+Developer+from+Hanoi;%24+cat+focus.txt;%3E+Web+apps%2C+Chrome+extensions%2C+desktop+tools%2C+Shopify;%24+echo+%24CONTACT;%3E+liam.chinh.dev%40gmail.com+%7C+linkedin.com%2Fin%2Fliamchinh" alt="$ whoami: Liam Chinh, Full-Stack Developer from Hanoi" />
+</p>
 
-- 🔭 I’m currently working on [NewsX](https://github.com/liamchinh/NewsX)
+<p align="center">
+  <a href="mailto:liam.chinh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-liam.chinh.dev%40gmail.com-00F5FF?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/liamchinh/"><img src="https://img.shields.io/badge/LinkedIn-liamchinh-00F5FF?style=flat-square&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+</p>
 
-- 🌱 I’m currently learning **React.JS**
+### Featured Projects
+<p align="center">
+  <a href="https://github.com/liamchinh/usage-band"><img src="assets/usage-band-card.svg" alt="usage-band" width="100%" /></a>
+</p>
 
-- 📫 How to reach me **liamchinh@gmail.com**
+### Tech Stack
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,js,php,html,css" /><br/><sub>Languages</sub>
+</p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nodejs,laravel,shopify,graphql,bootstrap" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/magento/magento-original.svg" height="48" alt="Magento" /><br/><sub>Frameworks & Platforms</sub>
+</p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=mysql,supabase,vercel" /><br/><sub>Data & Cloud</sub>
+</p>
+<p align="center">
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,figma,postman,jira,claude" /><br/><sub>Tools</sub>
+</p>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=liamchinh&theme=gotham&hide_border=false)
+### GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=liamchinh&theme=gotham" alt="GitHub streak" />
+</p>
 
-
+### Pac-Man Contributions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/liamchinh/liamchinh/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/liamchinh/liamchinh/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my contribution graph" src="https://raw.githubusercontent.com/liamchinh/liamchinh/output/pacman-contribution-graph.svg">
+</picture>
